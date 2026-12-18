@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-remote-engine",
+  "version": "0.1.0",
+  "canonicalId": "npm:dsh-remote-engine@0.1.0",
+  "originRepo": "WNLUO/dsh-mobile-plugin",
+  "sourceDigest": "sha256:a12c1cbd833d679ea67bdad2e79bc59696170174084fb6e8bd12d56f4d21a1ec",
+  "candidateDigest": "sha256:7c25aa9cc3a68c6a45d6ee27097e2f1f4640cc5614b87bfab8af865c149f9c98",
+  "updatedAt": "2026-12-18T15:55:30.950Z"
+}

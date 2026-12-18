@@ -1,0 +1,66 @@
+{
+  "name": "agh-remote-engine",
+  "version": "0.1.0",
+  "description": "远程电脑客户端协议引擎：配对邀请解析、加密配对、线路探测、绑定仓库与选路通道表，供 AGH 侧车与智能体工具共用。",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "engine",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agnes-plugin",
+    "remote-computer",
+    "client-protocol",
+    "e2ee",
+    "pairing"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=22"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "远程电脑客户端协议引擎",
+          "summary": "解析远程电脑配对邀请、完成加密配对、探测线路并管理本地绑定仓库。",
+          "description": "把远程电脑客户端协议引擎转换为 AGH 社区插件：六个工具覆盖协议与运行时自检、配对邀请解析、本机加密配对并把绑定写入本地仓库、线路探测、绑定列表与绑定删除；另附一份说明协议边界与排错的技能。配对只走普通 HTTP，隧道探测才按需加载 ws。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "远程电脑客户端协议引擎",
+              "summary": "解析远程电脑配对邀请、完成加密配对、探测线路并管理本地绑定仓库。",
+              "description": "把远程电脑客户端协议引擎转换为 AGH 社区插件：六个工具覆盖协议与运行时自检、配对邀请解析、本机加密配对并把绑定写入本地仓库、线路探测、绑定列表与绑定删除；另附一份说明协议边界与排错的技能。配对只走普通 HTTP，隧道探测才按需加载 ws。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "远程电脑客户端协议引擎",
+      "summary": "解析远程电脑配对邀请、完成加密配对、探测线路并管理本地绑定仓库。",
+      "description": "把远程电脑客户端协议引擎转换为 AGH 社区插件：六个工具覆盖协议与运行时自检、配对邀请解析、本机加密配对并把绑定写入本地仓库、线路探测、绑定列表与绑定删除；另附一份说明协议边界与排错的技能。配对只走普通 HTTP，隧道探测才按需加载 ws。",
+      "locales": {
+        "zh-CN": {
+          "displayName": "远程电脑客户端协议引擎",
+          "summary": "解析远程电脑配对邀请、完成加密配对、探测线路并管理本地绑定仓库。",
+          "description": "把远程电脑客户端协议引擎转换为 AGH 社区插件：六个工具覆盖协议与运行时自检、配对邀请解析、本机加密配对并把绑定写入本地仓库、线路探测、绑定列表与绑定删除；另附一份说明协议边界与排错的技能。配对只走普通 HTTP，隧道探测才按需加载 ws。"
+        }
+      }
+    }
+  }
+}
